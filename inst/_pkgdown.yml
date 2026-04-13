@@ -1,0 +1,31 @@
+
+template:
+  bootstrap: 5
+  bslib:
+    pkgdown-nav-height: 60px
+    base_font: {google: "Inter"}
+    heading_font: {google: "Inter"}
+  bootswatch: flatly
+  includes:
+    in_header: |
+      <style>
+        .navbar-brand img { height: 28px; }
+      </style>
+
+url: https://fbertran.github.io/SelectBoost.quantile/
+title: "SelectBoost.quantile"
+lang: en
+
+articles:
+  - title: "Articles"
+    contents:
+      - getting-started
+      - validation-study
+
+news:
+  one_page: true
+
+footer:
+  structure:
+    left: developed_by
+    right: built_with
